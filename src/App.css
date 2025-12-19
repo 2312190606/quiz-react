@@ -1,0 +1,150 @@
+.ant-layout {
+  min-height: 100vh;
+}
+
+.ant-layout-header {
+  line-height: 64px;
+  padding: 0 24px;
+  background: #f0f2f5;
+}
+
+.ant-layout-sider {
+  background: #fff;
+}
+
+.ant-menu {
+  height: 100%;
+}
+
+.ant-card {
+  margin-bottom: 20px;
+}
+
+.ant-form-inline .ant-form-item {
+  margin-right: 16px;
+  margin-bottom: 0;
+}
+
+.ant-table-wrapper {
+  overflow-x: auto;
+}
+
+.ant-pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .ant-layout-header {
+    font-size: 18px;
+    padding: 0 16px;
+  }
+
+  .ant-layout-sider {
+    display: none;
+  }
+
+  .ant-form-inline {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ant-form-inline .ant-form-item {
+    margin-right: 0;
+    margin-bottom: 16px;
+  }
+
+  /* 按钮hover效果 */
+  .add-user-btn,
+  .add-question-btn {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* 添加用户按钮 - 绿色主题 */
+  .add-user-btn {
+    background: linear-gradient(135deg, #52c41a 0%, #73d13d 100%);
+    border-color: #52c41a;
+    color: white;
+  }
+
+  .add-user-btn:hover {
+    background: linear-gradient(135deg, #389e0d 0%, #52c41a 100%);
+    border-color: #389e0d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(82, 196, 26, 0.4);
+  }
+
+  .add-user-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(82, 196, 26, 0.4);
+  }
+
+  /* 添加题目按钮 - 蓝色主题 */
+  .add-question-btn {
+    background: linear-gradient(135deg, #1890ff 0%, #40a9ff 100%);
+    border-color: #1890ff;
+    color: white;
+  }
+
+  .add-question-btn:hover {
+    background: linear-gradient(135deg, #096dd9 0%, #1890ff 100%);
+    border-color: #096dd9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(24, 144, 255, 0.4);
+  }
+
+  .add-question-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(24, 144, 255, 0.4);
+  }
+
+  /* 查询按钮hover效果 */
+  .search-btn {
+    background: linear-gradient(135deg, #722ed1 0%, #9254de 100%);
+    border-color: #722ed1;
+    color: white;
+  }
+
+  .search-btn:hover {
+    background: linear-gradient(135deg, #531dab 0%, #722ed1 100%);
+    border-color: #531dab;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(114, 46, 209, 0.4);
+  }
+
+  /* 删除按钮hover效果 */
+  .delete-btn {
+    transition: all 0.3s ease;
+  }
+
+  .delete-btn:hover {
+    color: #ff4d4f !important;
+    background: rgba(255, 77, 79, 0.1);
+    transform: scale(1.05);
+  }
+
+  /* 编辑按钮hover效果 */
+  .edit-btn {
+    transition: all 0.3s ease;
+  }
+
+  .edit-btn:hover {
+    color: #1890ff !important;
+    background: rgba(24, 144, 255, 0.1);
+    transform: scale(1.05);
+  }
+
+  /* 鼠标悬停时的表格行效果 */
+  .ant-table-row {
+    transition: all 0.3s ease;
+  }
+
+  .ant-table-row:hover {
+    background: #fafafa;
+    transform: scale(1.005);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+}
